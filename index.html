@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Sign Detector</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Traffic Sign Detector</h1>
+        <p>Point your camera at traffic signs to detect them.</p>
+        <p><strong>Detectable Signs:</strong> Stop, Curve Ahead, Men at Work, Speed Limit, No Way</p>
+        <p><em>Note: The current model only detects "Stop" signs. The other signs are not supported by the model and will not be detected. For a full detection system, a custom trained model would be needed.</em></p>
+        <div class="video-container">
+            <video id="video" autoplay playsinline></video>
+            <canvas id="canvas"></canvas>
+        </div>
+        <div id="detections"></div>
+        <button id="startBtn">Start Detection</button>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd"></script>
+    <script src="script.js"></script>
+</body>
+</html>
